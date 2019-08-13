@@ -1,1 +1,3 @@
-Welcome to the BluCart wiki!
+Welcome to the Shopping-Cart-Solution-CodeIgniter wiki!
+
+I provide you with a platform that allows you to quickly create an online store with a choice of multiple templates. The platform is written in Codeigniter and Bootstrap so it's easy to be edited by people who understand this frameworks. If you have any questions or something you do not know about the code you can write in issues and I will be happy to assist you. The system is well optimized for google search engine, and the code is also legible and fast to load from browsers.The elements used in it are free to use and you will not have any legal problems for using them.
